@@ -177,6 +177,10 @@ Creates a new node and attaches it to a parent.
 - `npm run format` - Format code with Prettier
 - `npm run format:check` - Check code formatting
 - `npm run client:dev` - Start React development server
+- `npm run client:lint` - Run ESLint on client code
+- `npm run client:lint:fix` - Run ESLint with auto-fix on client code
+- `npm run client:format` - Format client code with Prettier
+- `npm run client:format:check` - Check client code formatting
 
 ### Database Migrations
 

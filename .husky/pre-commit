@@ -3,17 +3,31 @@
 
 echo "🔍 Running pre-commit checks..."
 
-# Run ESLint
+# Run ESLint on backend
 npm run lint
 if [ $? -ne 0 ]; then
-  echo "❌ ESLint found issues. Please fix them before committing."
+  echo "❌ Backend ESLint found issues. Please fix them before committing."
   exit 1
 fi
 
-# Run Prettier check
+# Run Prettier check on backend
 npm run format:check
 if [ $? -ne 0 ]; then
-  echo "❌ Prettier found formatting issues. Please run 'npm run format' to fix them."
+  echo "❌ Backend Prettier found formatting issues. Please run 'npm run format' to fix them."
+  exit 1
+fi
+
+# Run ESLint on client
+npm run client:lint
+if [ $? -ne 0 ]; then
+  echo "❌ Client ESLint found issues. Please fix them before committing."
+  exit 1
+fi
+
+# Run Prettier check on client
+npm run client:format:check
+if [ $? -ne 0 ]; then
+  echo "❌ Client Prettier found formatting issues. Please run 'npm run client:format' to fix them."
   exit 1
 fi
 

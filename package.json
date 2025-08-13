@@ -18,8 +18,12 @@
     "format": "prettier --write \"src/**/*.{ts,js,json,md}\"",
     "format:check": "prettier --check \"src/**/*.{ts,js,json,md}\"",
     "client:build": "cd client && npm run build",
-    "client:dev": "cd client && npm start",
+    "client:dev": "cd client && npm run dev",
     "client:install": "cd client && npm install",
+    "client:lint": "cd client && npm run lint",
+    "client:lint:fix": "cd client && npm run lint:fix",
+    "client:format": "cd client && npm run format",
+    "client:format:check": "cd client && npm run format:check",
     "prepare": "husky install"
   },
   "keywords": [
