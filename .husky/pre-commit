@@ -1,0 +1,27 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🔍 Running pre-commit checks..."
+
+# Run ESLint
+npm run lint
+if [ $? -ne 0 ]; then
+  echo "❌ ESLint found issues. Please fix them before committing."
+  exit 1
+fi
+
+# Run Prettier check
+npm run format:check
+if [ $? -ne 0 ]; then
+  echo "❌ Prettier found formatting issues. Please run 'npm run format' to fix them."
+  exit 1
+fi
+
+# Run tests
+npm test
+if [ $? -ne 0 ]; then
+  echo "❌ Tests failed. Please fix them before committing."
+  exit 1
+fi
+
+echo "✅ All pre-commit checks passed!"

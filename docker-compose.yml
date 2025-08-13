@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: tree_api_db
+    environment:
+      POSTGRES_DB: tree_api
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./src/database/migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U postgres -d tree_api']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Tree API Backend
+  api:
+    build: .
+    container_name: tree_api_backend
+    environment:
+      NODE_ENV: development
+      PORT: 3001
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: tree_api
+      DB_USER: postgres
+      DB_PASSWORD: password
+      DB_SSL: false
+      DATABASE_URL: postgresql://postgres:password@postgres:5432/tree_api
+      LOG_LEVEL: debug
+    ports:
+      - '3001:3001'
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./logs:/app/logs
+      - ./src:/app/src
+    command: npm run dev
+
+  # React Frontend
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: tree_api_frontend
+    ports:
+      - '3000:3000'
+    environment:
+      REACT_APP_API_URL: http://localhost:3001/api
+    depends_on:
+      - api
+    volumes:
+      - ./client/src:/app/src
+      - /app/node_modules
+
+volumes:
+  postgres_data:
