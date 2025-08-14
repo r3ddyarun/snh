@@ -47,3 +47,362 @@
 {"level":"info","message":"SIGINT received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-13T22:55:21.992Z"}
 {"level":"info","message":"Database connected successfully","service":"tree-api","timestamp":"2025-08-13T22:55:33.259Z"}
 {"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-13T22:55:33.264Z"}
+{"level":"info","message":"Database connected successfully","service":"tree-api","timestamp":"2025-08-14T00:36:00.068Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:36:00.073Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:36:10.168Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:40:40.324Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:40:40.342Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:40:40.343Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:40:40.346Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:40:47.485Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:40:47.488Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:40:47.882Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:40:47.905Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:40:47.906Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:40:47.908Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:41:06.560Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:41:06.564Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:41:06.959Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:41:06.984Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:41:06.985Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:41:06.988Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:41:14.901Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:41:14.916Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:41:15.345Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:41:15.356Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:41:15.357Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:41:15.359Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:42:14.803Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:42:14.808Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:42:16.914Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:42:16.932Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:42:16.933Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:42:16.936Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:42:32.006Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:42:32.010Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:42:32.580Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:42:32.597Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:42:32.598Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:42:32.601Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T00:43:01.113Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T00:43:01.117Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T00:43:01.669Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T00:43:01.686Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T00:43:01.687Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T00:43:01.689Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:24:48.834Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:24:48.858Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:24:49.508Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:24:49.549Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:24:49.550Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:24:49.553Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:24:55.720Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:24:55.723Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:24:56.161Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:24:56.177Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:24:56.178Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:24:56.181Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:25:00.700Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:00.702Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:25:01.134Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:01.152Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:25:01.154Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:25:01.156Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:25:05.962Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:05.965Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:25:06.361Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:06.383Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:25:06.385Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:25:06.387Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:25:10.770Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:10.774Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:25:11.175Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:11.203Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:25:11.205Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:25:11.207Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:25:14.212Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:14.215Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:25:14.626Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:14.646Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:25:14.648Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:25:14.651Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:25:18.775Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:18.778Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:25:19.185Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:25:19.211Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:25:19.212Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:25:19.215Z"}
+{"level":"info","message":"GET /api/tree 200 113ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:30:07.220Z"}
+{"level":"info","message":"GET /api/tree 200 18ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:30:12.872Z"}
+{"level":"info","message":"GET /api/tree 200 36ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:30:12.893Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:30:43.338Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:30:43.348Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:31:03.844Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:31:03.876Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:31:03.877Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:31:03.880Z"}
+{"level":"info","message":"GET / 404 11ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:31:45.087Z"}
+{"level":"info","message":"GET /api/tree 200 87ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:31:50.219Z"}
+{"level":"info","message":"GET /api/tree 200 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:32:04.395Z"}
+{"level":"info","message":"GET /api/tree 304 4ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:32:04.405Z"}
+{"level":"info","message":"GET /api/tree 200 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:32:08.050Z"}
+{"level":"info","message":"GET /api/tree 200 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:32:08.072Z"}
+{"level":"info","message":"GET /api/tree 304 19ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:33:38.952Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:33:38.964Z"}
+{"level":"info","message":"GET /api/tree 304 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:33:40.923Z"}
+{"level":"info","message":"GET /api/tree 304 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:33:40.931Z"}
+{"level":"info","message":"GET /api/tree 200 48ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:04.138Z"}
+{"level":"info","message":"GET /api/tree 200 77ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:04.174Z"}
+{"level":"info","message":"GET / 404 2ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:08.992Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json 404 3ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:09.041Z"}
+{"level":"info","message":"GET /favicon.ico 404 2ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:09.201Z"}
+{"level":"info","message":"GET /api/tree 304 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:18.784Z"}
+{"level":"info","message":"GET /api/tree 304 16ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:34:18.803Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:50:13.474Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:50:13.483Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:50:22.582Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:50:22.609Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:50:22.610Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:50:22.612Z"}
+{"level":"info","message":"GET / 404 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:50:28.081Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json 404 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:50:28.141Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:51:11.702Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:51:11.707Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:51:18.083Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:51:18.106Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:51:18.107Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:51:18.111Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:51:45.074Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:51:45.078Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:51:45.977Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:51:45.998Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:51:45.999Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:51:46.001Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:09.949Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:09.971Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:52:14.855Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:14.859Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:15.320Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:15.357Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:52:15.358Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:52:15.360Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:15.554Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:15.576Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:52:31.046Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:31.050Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:31.540Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:31.558Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:52:31.559Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:52:31.562Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:31.629Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:31.670Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:52:53.532Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:52:53.559Z"}
+{"level":"info","message":"GET / 200 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:52:56.992Z"}
+{"level":"info","message":"GET /api/tree 200 42ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:53:00.441Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:53:03.592Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T04:53:03.594Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T04:53:03.596Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T04:54:05.047Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T04:54:05.080Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T04:54:05.080Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T04:54:05.083Z"}
+{"level":"info","message":"GET / 200 15ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.349Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json 200 42ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.416Z"}
+{"level":"info","message":"GET /assets/index-CMy_UtPc.css 200 9ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.422Z"}
+{"level":"info","message":"GET /assets/index-s7cVy4ng.js 200 23ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.428Z"}
+{"level":"info","message":"GET /assets/index-s7cVy4ng.js.map 200 28ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.481Z"}
+{"level":"info","message":"GET /favicon.ico 200 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.596Z"}
+{"level":"info","message":"GET /manifest.json 200 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.601Z"}
+{"level":"info","message":"GET /api/tree 304 71ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:54:08.656Z"}
+{"level":"info","message":"GET / 200 13ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.276Z"}
+{"level":"info","message":"GET /assets/index-CMy_UtPc.css 200 21ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.337Z"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json 304 2ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.341Z"}
+{"level":"info","message":"GET /assets/index-s7cVy4ng.js 200 33ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.344Z"}
+{"level":"info","message":"GET /manifest.json 304 3ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.397Z"}
+{"level":"info","message":"GET /assets/index-s7cVy4ng.js.map 304 1ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.422Z"}
+{"level":"info","message":"GET /api/tree 304 38ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.423Z"}
+{"level":"info","message":"GET /favicon.ico 200 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:55:52.424Z"}
+{"level":"info","message":"GET /api/tree 304 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:56:17.093Z"}
+{"level":"info","message":"GET /api/tree 304 14ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:56:17.108Z"}
+{"level":"info","message":"GET /api/tree 200 30ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:58:02.376Z"}
+{"level":"info","message":"GET /api/tree 200 59ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:58:02.410Z"}
+{"level":"info","message":"GET /api/tree 304 21ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:59:28.928Z"}
+{"level":"info","message":"GET /api/tree 200 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:59:35.450Z"}
+{"level":"info","message":"GET /api/tree 200 52ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T04:59:35.495Z"}
+{"level":"info","message":"GET /api/tree 304 26ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:01:53.087Z"}
+{"level":"info","message":"GET /api/tree 304 11ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:01:53.101Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:08:20.377Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:08:20.381Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:08:21.241Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:08:21.260Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:08:21.261Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:08:21.264Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:08:36.351Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:08:36.354Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:08:37.172Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:08:37.201Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:08:37.202Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:08:37.205Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:08:47.489Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:08:47.492Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:09:02.987Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:09:03.023Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:09:03.024Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:09:03.026Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:09:12.746Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:09:12.749Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:09:13.485Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:09:13.509Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:09:13.510Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:09:13.512Z"}
+{"level":"info","message":"GET /api/tree 304 91ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:10:19.269Z"}
+{"level":"info","message":"GET /api/tree 304 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:10:19.278Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:10:21.926Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:10:21.928Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:10:22.875Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:10:22.911Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:10:22.911Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:10:22.915Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:11:15.082Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:11:15.086Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:11:15.830Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:11:15.854Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:11:15.854Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:11:15.858Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:17:42.455Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:17:42.474Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:17:43.308Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:17:43.339Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:17:43.340Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:17:43.343Z"}
+{"level":"info","message":"GET /api/tree 304 82ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:25:47.994Z"}
+{"level":"info","message":"GET /api/tree 304 27ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:25:50.078Z"}
+{"level":"info","message":"GET /api/tree 304 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:25:50.088Z"}
+{"level":"info","message":"POST /api/tree 400 8ms - 30 bytes","service":"tree-api","timestamp":"2025-08-14T05:25:57.072Z"}
+{"level":"info","message":"Created tree node: t1 (ID: 14)","service":"tree-api","timestamp":"2025-08-14T05:26:08.450Z"}
+{"level":"info","message":"Created new tree node: t1 (ID: 14)","service":"tree-api","timestamp":"2025-08-14T05:26:08.451Z"}
+{"level":"info","message":"POST /api/tree 201 83ms - 27 bytes","service":"tree-api","timestamp":"2025-08-14T05:26:08.455Z"}
+{"level":"info","message":"GET /api/tree 200 11ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:26:08.469Z"}
+{"level":"info","message":"GET /api/tree 304 14ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:26:10.690Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:26:10.702Z"}
+{"level":"info","message":"GET /api/tree 304 19ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:27:10.948Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:27:10.956Z"}
+{"level":"info","message":"GET /api/tree 304 48ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:38:23.149Z"}
+{"level":"info","message":"GET /api/tree 304 4ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:38:23.154Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:47:39.112Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:47:39.116Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:47:40.132Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:47:40.160Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:47:40.161Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:47:40.164Z"}
+{"level":"info","message":"GET /api/tree 200 102ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:51:10.036Z"}
+{"level":"info","message":"GET /api/tree 200 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:51:29.038Z"}
+{"level":"info","message":"GET /api/tree 200 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:51:34.981Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:52:19.486Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:52:19.490Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:52:20.386Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:52:20.421Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:52:20.421Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:52:20.425Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T05:54:40.319Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T05:54:40.330Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T05:54:43.949Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T05:54:43.989Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T05:54:43.989Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T05:54:43.992Z"}
+{"level":"info","message":"GET /api/tree 200 57ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:54:48.342Z"}
+{"level":"info","message":"GET /api/tree 304 19ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:55:23.458Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:55:36.446Z"}
+{"level":"info","message":"GET /api/tree 200 38ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:55:42.877Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:57:10.452Z"}
+{"level":"info","message":"GET /api/tree 304 14ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T05:57:27.702Z"}
+{"level":"info","message":"GET /api/tree 304 36ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:00:55.920Z"}
+{"level":"info","message":"GET /api/tree 304 39ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:01:41.340Z"}
+{"level":"error","message":"Prisma Error:","service":"tree-api","timestamp":"2025-08-14T06:03:51.939Z"}
+{"clientVersion":"6.14.0","code":"P2010","level":"error","message":"Error counting descendants for node 10: \nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column t.parent_id does not exist`","meta":{"code":"42703","message":"column t.parent_id does not exist"},"name":"PrismaClientKnownRequestError","service":"tree-api","stack":"PrismaClientKnownRequestError: \nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column t.parent_id does not exist`\n    at ei.handleRequestError (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:228:13)\n    at ei.handleAndLogRequestError (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:174:12)\n    at ei.request (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:143:12)\n    at a (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:833:24)\n    at PrismaService.countDescendants (/Users/arunreddy/Documents/GitHub/snh/src/services/prismaService.ts:241:22)\n    at PrismaService.deleteTreeNode (/Users/arunreddy/Documents/GitHub/snh/src/services/prismaService.ts:223:31)\n    at TreeService.deleteNode (/Users/arunreddy/Documents/GitHub/snh/src/services/treeService.ts:109:23)\n    at deleteNode (/Users/arunreddy/Documents/GitHub/snh/src/controllers/treeController.ts:209:7)","timestamp":"2025-08-14T06:03:51.946Z"}
+{"level":"info","message":"Deleted tree node: 10 (Sales) with 0 descendants","service":"tree-api","timestamp":"2025-08-14T06:03:51.972Z"}
+{"level":"info","message":"Deleted tree node: 10","service":"tree-api","timestamp":"2025-08-14T06:03:51.973Z"}
+{"level":"info","message":"DELETE /api/tree/10 200 205ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:03:51.975Z"}
+{"level":"info","message":"GET /api/tree 200 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:03:51.985Z"}
+{"level":"info","message":"POST /api/tree 400 7ms - 38 bytes","service":"tree-api","timestamp":"2025-08-14T06:03:56.255Z"}
+{"level":"info","message":"POST /api/tree 400 7ms - 38 bytes","service":"tree-api","timestamp":"2025-08-14T06:04:03.664Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:04:30.529Z"}
+{"level":"info","message":"GET /api/tree 304 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:04:52.539Z"}
+{"level":"info","message":"GET /api/tree 304 9ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:04:55.527Z"}
+{"level":"info","message":"GET /api/tree 304 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:03.530Z"}
+{"level":"info","message":"Created tree node: m1 (ID: 15)","service":"tree-api","timestamp":"2025-08-14T06:05:09.214Z"}
+{"level":"info","message":"Created new tree node: m1 (ID: 15)","service":"tree-api","timestamp":"2025-08-14T06:05:09.215Z"}
+{"level":"info","message":"POST /api/tree 201 68ms - 28 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:09.217Z"}
+{"level":"info","message":"GET /api/tree 200 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:09.232Z"}
+{"level":"error","message":"Prisma Error:","service":"tree-api","timestamp":"2025-08-14T06:05:14.331Z"}
+{"clientVersion":"6.14.0","code":"P2010","level":"error","message":"Error counting descendants for node 11: \nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column t.parent_id does not exist`","meta":{"code":"42703","message":"column t.parent_id does not exist"},"name":"PrismaClientKnownRequestError","service":"tree-api","stack":"PrismaClientKnownRequestError: \nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column t.parent_id does not exist`\n    at ei.handleRequestError (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:228:13)\n    at ei.handleAndLogRequestError (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:174:12)\n    at ei.request (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/RequestHandler.ts:143:12)\n    at a (/Users/arunreddy/Documents/GitHub/snh/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:833:24)\n    at PrismaService.countDescendants (/Users/arunreddy/Documents/GitHub/snh/src/services/prismaService.ts:241:22)\n    at PrismaService.deleteTreeNode (/Users/arunreddy/Documents/GitHub/snh/src/services/prismaService.ts:223:31)\n    at TreeService.deleteNode (/Users/arunreddy/Documents/GitHub/snh/src/services/treeService.ts:109:23)\n    at deleteNode (/Users/arunreddy/Documents/GitHub/snh/src/controllers/treeController.ts:209:7)","timestamp":"2025-08-14T06:05:14.332Z"}
+{"level":"info","message":"Deleted tree node: 11 (Marketing) with 0 descendants","service":"tree-api","timestamp":"2025-08-14T06:05:14.335Z"}
+{"level":"info","message":"Deleted tree node: 11","service":"tree-api","timestamp":"2025-08-14T06:05:14.335Z"}
+{"level":"info","message":"DELETE /api/tree/11 200 22ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:14.336Z"}
+{"level":"info","message":"GET /api/tree 200 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:14.345Z"}
+{"level":"info","message":"GET /api/tree 304 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:05:15.915Z"}
+{"level":"info","message":"GET /api/tree 304 451ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:12:42.721Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T06:12:42.735Z"}
+{"level":"info","message":"GET /api/tree 200 25ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T07:33:50.566Z"}
+{"level":"info","message":"GET /api/tree 304 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T08:14:08.204Z"}
+{"level":"info","message":"GET /api/tree 304 14ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T09:36:52.011Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T11:00:00.621Z"}
+{"level":"info","message":"GET /api/tree 304 11ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T12:10:03.162Z"}
+{"level":"info","message":"GET /api/tree 304 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T13:19:21.217Z"}
+{"level":"info","message":"GET /api/tree 304 45ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T14:10:57.238Z"}
+{"level":"info","message":"GET /api/tree 304 15ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T14:22:30.983Z"}
+{"level":"info","message":"GET /api/tree 304 24ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T14:56:53.945Z"}
+{"level":"info","message":"GET /api/tree 304 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T15:11:56.872Z"}
+{"level":"info","message":"GET /api/tree 304 25ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T15:46:51.969Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T16:13:00.785Z"}
+{"level":"info","message":"GET /api/tree 304 42ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T16:54:14.693Z"}
+{"level":"info","message":"GET /api/tree 304 33ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T17:00:47.018Z"}
+{"level":"info","message":"GET /api/tree 304 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T17:13:59.432Z"}
+{"level":"info","message":"GET /api/tree 304 148ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T18:58:00.587Z"}
+{"level":"info","message":"GET /api/tree 304 2ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T18:58:00.592Z"}
+{"level":"info","message":"GET /api/tree 304 188ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T18:58:19.674Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T18:58:19.680Z"}
+{"level":"info","message":"GET /api/tree 304 8ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T18:58:45.662Z"}
+{"level":"info","message":"GET /api/tree 304 48ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:01.594Z"}
+{"level":"info","message":"GET /api/tree 304 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:04.123Z"}
+{"level":"info","message":"Created tree node: t2 (ID: 16)","service":"tree-api","timestamp":"2025-08-14T19:04:12.710Z"}
+{"level":"info","message":"Created new tree node: t2 (ID: 16)","service":"tree-api","timestamp":"2025-08-14T19:04:12.710Z"}
+{"level":"info","message":"POST /api/tree 201 63ms - 28 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:12.714Z"}
+{"level":"info","message":"GET /api/tree 200 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:12.733Z"}
+{"level":"info","message":"GET /api/tree 200 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:41.128Z"}
+{"level":"info","message":"GET /api/tree 200 9ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:04:56.461Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T19:13:55.427Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T19:13:55.476Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T19:13:55.476Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T19:13:55.479Z"}
+{"level":"info","message":"GET /api/tree 304 69ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:14:00.527Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:14:00.533Z"}
+{"level":"info","message":"GET /api/tree 304 19ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:17:20.555Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:17:20.563Z"}
+{"level":"info","message":"GET /api/tree 304 30ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:18:41.131Z"}
+{"level":"info","message":"GET /api/tree 304 6ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:18:41.139Z"}
+{"level":"info","message":"GET /api/tree 304 22ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:18:44.581Z"}
+{"level":"info","message":"GET /api/tree 304 16ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:18:44.603Z"}
+{"level":"info","message":"GET /api/tree 304 39ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:19:20.031Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T19:19:46.596Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T19:19:46.621Z"}
+{"level":"info","message":"GET /api/tree 304 38ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:20:23.075Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:20:23.081Z"}
+{"level":"info","message":"GET /api/tree 200 63ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:23:23.427Z"}
+{"level":"info","message":"GET /api/tree 200 81ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:23:23.449Z"}
+{"level":"info","message":"GET /api/tree 304 7ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:23:36.745Z"}
+{"level":"info","message":"GET /api/tree 304 27ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:25:24.933Z"}
+{"level":"info","message":"GET /api/tree 304 12ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:25:24.953Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T19:26:47.162Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T19:26:47.191Z"}
+{"level":"info","message":"GET /api/tree 304 25ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:27:10.597Z"}
+{"level":"info","message":"GET /api/tree 304 5ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:27:10.604Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"tree-api","timestamp":"2025-08-14T19:33:39.349Z"}
+{"level":"info","message":"Prisma disconnected successfully","service":"tree-api","timestamp":"2025-08-14T19:33:39.352Z"}
+{"level":"info","message":"Prisma Info:","service":"tree-api","timestamp":"2025-08-14T19:33:40.045Z"}
+{"level":"info","message":"Prisma connected successfully","service":"tree-api","timestamp":"2025-08-14T19:33:40.063Z"}
+{"level":"info","message":"Database connected successfully via Prisma","service":"tree-api","timestamp":"2025-08-14T19:33:40.064Z"}
+{"environment":"development","level":"info","message":"Server started successfully","port":3001,"service":"tree-api","timestamp":"2025-08-14T19:33:40.066Z"}
+{"level":"info","message":"GET /api/tree 304 82ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:39:34.712Z"}
+{"level":"info","message":"GET /api/tree 304 10ms - 2 bytes","service":"tree-api","timestamp":"2025-08-14T19:39:34.724Z"}

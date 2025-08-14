@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import treeController from '../controllers/treeController';
-import { validateCreateNode, validate } from '../middleware/validation';
+import { validate, validateCreateNode } from '../middleware/validation';
 
 const router = Router();
 
@@ -18,6 +18,9 @@ router.get('/:id', treeController.getNodeById);
 
 // GET /api/tree/:id/subtree - Get subtree
 router.get('/:id/subtree', treeController.getSubtree);
+
+// GET /api/tree/:id/descendants - Get all descendants
+router.get('/:id/descendants', treeController.getDescendants);
 
 // PUT /api/tree/:id - Update node
 router.put('/:id', treeController.updateNode);

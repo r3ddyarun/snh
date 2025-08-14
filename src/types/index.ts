@@ -1,11 +1,10 @@
-export interface TreeNode {
-  id: number;
-  label: string;
-  parentId?: number | null;
-  children: TreeNode[];
-  createdAt: Date;
-  updatedAt: Date;
-}
+import { TreeNode as PrismaTreeNode } from '@prisma/client';
+
+export type TreeNode = PrismaTreeNode & {
+  children?: TreeNode[];
+  parent?: TreeNode | null;
+  categories?: any[];
+};
 
 export interface CreateNodeRequest {
   label: string;

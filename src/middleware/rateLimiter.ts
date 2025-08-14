@@ -8,7 +8,7 @@ export default rateLimit({
   max: maxRequests,
   message: {
     success: false,
-    error: 'Too many requests from this IP, please try again later.'
+    error: 'Too many requests from this IP, please try again later.',
   },
   standardHeaders: true,
   legacyHeaders: false,
@@ -16,7 +16,7 @@ export default rateLimit({
     res.status(429).json({
       success: false,
       error: 'Too many requests from this IP, please try again later.',
-      retryAfter: Math.ceil(windowMs / 1000)
+      retryAfter: Math.ceil(windowMs / 1000),
     });
-  }
+  },
 });

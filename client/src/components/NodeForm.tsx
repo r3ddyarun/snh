@@ -1,6 +1,9 @@
-import React, { useState, useEffect } from 'react';
-import { TreeNode, TreeFormData } from '../types';
-import { X, Save, Plus } from 'lucide-react';
+import { Plus, Save, X } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { cn } from '../lib/utils';
+import { TreeFormData, TreeNode } from '../types';
+import { Button } from './ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
 
 interface NodeFormProps {
   isOpen: boolean;
@@ -17,11 +20,11 @@ const NodeForm: React.FC<NodeFormProps> = ({
   onSubmit,
   node,
   parentId,
-  availableParents = []
+  availableParents = [],
 }) => {
   const [formData, setFormData] = useState<TreeFormData>({
     label: '',
-    parentId: null
+    parentId: null,
   });
   const [errors, setErrors] = useState<{ [key: string]: string }>({});
 
@@ -32,12 +35,12 @@ const NodeForm: React.FC<NodeFormProps> = ({
     if (node) {
       setFormData({
         label: node.label,
-        parentId: node.parentId || null
+        parentId: node.parentId || null,
       });
     } else {
       setFormData({
         label: '',
-        parentId: parentId
+        parentId,
       });
     }
     setErrors({});
@@ -62,7 +65,7 @@ const NodeForm: React.FC<NodeFormProps> = ({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     if (validateForm()) {
       onSubmit(formData);
       onClose();
@@ -78,97 +81,102 @@ const NodeForm: React.FC<NodeFormProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-      <div className="bg-white rounded-lg shadow-xl w-full max-w-md mx-4 animate-slide-up">
-        {/* Header */}
-        <div className="flex items-center justify-between p-6 border-b border-gray-200">
-          <h2 className="text-xl font-semibold text-gray-900">{title}</h2>
-          <button
+    <div className='fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4'>
+      <Card className='w-full max-w-md animate-slide-up glass-card shadow-corporate'>
+        <CardHeader className='flex flex-row items-center justify-between space-y-0 pb-4'>
+          <CardTitle className='text-xl font-semibold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent'>
+            {title}
+          </CardTitle>
+          <Button
+            variant='ghost'
+            size='icon'
             onClick={handleClose}
-            className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
+            className='h-8 w-8 p-0 glass hover:bg-white/20 transition-all duration-300'
           >
-            <X className="w-5 h-5 text-gray-500" />
-          </button>
-        </div>
+            <X className='w-4 h-4' />
+          </Button>
+        </CardHeader>
 
-        {/* Form */}
-        <form onSubmit={handleSubmit} className="p-6 space-y-4">
-          {/* Label Input */}
-          <div>
-            <label htmlFor="label" className="block text-sm font-medium text-gray-700 mb-2">
-              Node Label *
-            </label>
-            <input
-              type="text"
-              id="label"
-              value={formData.label}
-              onChange={(e) => setFormData({ ...formData, label: e.target.value })}
-              className={`
-                w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500
-                ${errors.label ? 'border-red-300' : 'border-gray-300'}
-              `}
-              placeholder="Enter node label"
-              maxLength={255}
-            />
-            {errors.label && (
-              <p className="mt-1 text-sm text-red-600">{errors.label}</p>
-            )}
-          </div>
+        <CardContent>
+          <form onSubmit={handleSubmit} className='space-y-4'>
+            {/* Label Input */}
+            <div className='space-y-2'>
+              <label htmlFor='label' className='text-sm font-medium text-gray-700'>
+                Node Label *
+              </label>
+              <input
+                type='text'
+                id='label'
+                value={formData.label}
+                onChange={e => setFormData({ ...formData, label: e.target.value })}
+                className={cn(
+                  'w-full px-4 py-3 border rounded-xl focus:outline-none focus:ring-2 transition-all duration-300 glass',
+                  errors.label
+                    ? 'border-red-300/50 focus:ring-red-500 focus:border-red-400'
+                    : 'border-white/30 focus:ring-blue-500 focus:border-blue-400'
+                )}
+                placeholder='Enter node label'
+                maxLength={255}
+              />
+              {errors.label && <p className='text-sm text-red-600'>{errors.label}</p>}
+            </div>
 
-          {/* Parent Selection */}
-          <div>
-            <label htmlFor="parentId" className="block text-sm font-medium text-gray-700 mb-2">
-              Parent Node
-            </label>
-            <select
-              id="parentId"
-              value={formData.parentId || ''}
-              onChange={(e) => setFormData({ 
-                ...formData, 
-                parentId: e.target.value ? parseInt(e.target.value) : null 
-              })}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              <option value="">No parent (root node)</option>
-              {availableParents.map((parent) => (
-                <option key={parent.id} value={parent.id}>
-                  {parent.label}
-                </option>
-              ))}
-            </select>
-            {errors.parentId && (
-              <p className="mt-1 text-sm text-red-600">{errors.parentId}</p>
-            )}
-          </div>
+            {/* Parent Selection */}
+            <div className='space-y-2'>
+              <label htmlFor='parentId' className='text-sm font-medium text-gray-700'>
+                Parent Node
+              </label>
+              <select
+                id='parentId'
+                value={formData.parentId || ''}
+                onChange={e =>
+                  setFormData({
+                    ...formData,
+                    parentId: e.target.value ? parseInt(e.target.value) : null,
+                  })
+                }
+                className='w-full px-4 py-3 border border-white/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300 glass'
+              >
+                <option value=''>No parent (root node)</option>
+                {availableParents.map(parent => (
+                  <option key={parent.id} value={parent.id}>
+                    {parent.label}
+                  </option>
+                ))}
+              </select>
+              {errors.parentId && <p className='text-sm text-red-600'>{errors.parentId}</p>}
+            </div>
 
-          {/* Action Buttons */}
-          <div className="flex items-center justify-end gap-3 pt-4">
-            <button
-              type="button"
-              onClick={handleClose}
-              className="px-4 py-2 text-gray-700 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors"
-            >
-              Cancel
-            </button>
-            <button
-              type="submit"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
-            >
-              {isEditing ? (
-                <>
-                  <Save className="w-4 h-4" />
-                  Save Changes
-                </>
-              ) : (
-                <>
-                  <Plus className="w-4 h-4" />
-                  Add Node
-                </>
-              )}
-            </button>
-          </div>
-        </form>
-      </div>
+            {/* Action Buttons */}
+            <div className='flex items-center justify-end gap-3 pt-4'>
+              <Button
+                type='button'
+                variant='outline'
+                onClick={handleClose}
+                className='px-4 py-2 glass hover:bg-white/20 transition-all duration-300'
+              >
+                Cancel
+              </Button>
+              <Button
+                type='submit'
+                className='inline-flex items-center gap-2 px-4 py-2 corporate-gradient text-white shadow-corporate hover:shadow-corporate-hover transform hover:scale-105 transition-all duration-300'
+              >
+                {isEditing ? (
+                  <>
+                    <Save className='w-4 h-4' />
+                    Save Changes
+                  </>
+                ) : (
+                  <>
+                    <Plus className='w-4 h-4' />
+                    Add Node
+                  </>
+                )}
+              </Button>
+            </div>
+          </form>
+        </CardContent>
+      </Card>
     </div>
   );
 };

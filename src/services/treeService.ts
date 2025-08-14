@@ -1,50 +1,12 @@
-import db from '../database/connection';
-import { TreeNode, CreateNodeRequest, CreateNodeResponse, DatabaseNode } from '../types';
+import { CreateNodeRequest, CreateNodeResponse, TreeNode } from '../types';
 import logger from '../utils/logger';
+import PrismaService from './prismaService';
 
 class TreeService {
-  /**
-   * Convert database node to tree node format
-   */
-  private mapDatabaseNodeToTreeNode(dbNode: DatabaseNode): TreeNode {
-    return {
-      id: dbNode.id,
-      label: dbNode.label,
-      parentId: dbNode.parent_id,
-      children: [],
-      createdAt: dbNode.created_at,
-      updatedAt: dbNode.updated_at
-    };
-  }
+  private prismaService: PrismaService;
 
-  /**
-   * Build hierarchical tree structure from flat database nodes
-   */
-  private buildTreeStructure(nodes: DatabaseNode[]): TreeNode[] {
-    const nodeMap = new Map<number, TreeNode>();
-    const roots: TreeNode[] = [];
-
-    // First pass: create all nodes
-    nodes.forEach(dbNode => {
-      const node = this.mapDatabaseNodeToTreeNode(dbNode);
-      nodeMap.set(node.id, node);
-    });
-
-    // Second pass: build parent-child relationships
-    nodes.forEach(dbNode => {
-      const node = nodeMap.get(dbNode.id)!;
-      
-      if (dbNode.parent_id === null) {
-        roots.push(node);
-      } else {
-        const parent = nodeMap.get(dbNode.parent_id);
-        if (parent) {
-          parent.children.push(node);
-        }
-      }
-    });
-
-    return roots;
+  constructor() {
+    this.prismaService = PrismaService.getInstance();
   }
 
   /**
@@ -52,15 +14,7 @@ class TreeService {
    */
   async getAllTrees(): Promise<TreeNode[]> {
     try {
-      const result = await db.query(
-        'SELECT * FROM trees ORDER BY parent_id NULLS FIRST, created_at ASC'
-      );
-
-      if (result.rows.length === 0) {
-        return [];
-      }
-
-      return this.buildTreeStructure(result.rows);
+      return await this.prismaService.findRootNodes();
     } catch (error) {
       logger.error('Error fetching all trees:', error);
       throw new Error('Failed to fetch trees');
@@ -72,16 +26,7 @@ class TreeService {
    */
   async getNodeById(id: number): Promise<TreeNode | null> {
     try {
-      const result = await db.query(
-        'SELECT * FROM trees WHERE id = $1',
-        [id]
-      );
-
-      if (result.rows.length === 0) {
-        return null;
-      }
-
-      return this.mapDatabaseNodeToTreeNode(result.rows[0]);
+      return await this.prismaService.findTreeNodeById(id);
     } catch (error) {
       logger.error(`Error fetching node ${id}:`, error);
       throw new Error('Failed to fetch node');
@@ -93,11 +38,7 @@ class TreeService {
    */
   async nodeExists(id: number): Promise<boolean> {
     try {
-      const result = await db.query(
-        'SELECT EXISTS(SELECT 1 FROM trees WHERE id = $1)',
-        [id]
-      );
-      return result.rows[0].exists;
+      return await this.prismaService.nodeExists(id);
     } catch (error) {
       logger.error(`Error checking if node ${id} exists:`, error);
       throw new Error('Failed to check node existence');
@@ -117,20 +58,18 @@ class TreeService {
         }
       }
 
-      const result = await db.query(
-        'INSERT INTO trees (label, parent_id) VALUES ($1, $2) RETURNING id, label, parent_id, created_at',
-        [data.label, data.parentId]
-      );
+      const newNode = await this.prismaService.createTreeNode({
+        label: data.label,
+        ...(data.parentId && { parent: { connect: { id: data.parentId } } }),
+      });
 
-      const newNode = result.rows[0];
-      
       logger.info(`Created new tree node: ${newNode.label} (ID: ${newNode.id})`);
 
       return {
         id: newNode.id,
         label: newNode.label,
-        parentId: newNode.parent_id,
-        createdAt: newNode.created_at
+        parentId: newNode.parentId,
+        createdAt: newNode.createdAt,
       };
     } catch (error) {
       logger.error('Error creating tree node:', error);
@@ -143,39 +82,22 @@ class TreeService {
    */
   async getSubtree(rootId: number): Promise<TreeNode | null> {
     try {
-      // Get all descendants using recursive CTE
-      const result = await db.query(`
-        WITH RECURSIVE tree_nodes AS (
-          SELECT id, label, parent_id, created_at, updated_at, 0 as level
-          FROM trees
-          WHERE id = $1
-          
-          UNION ALL
-          
-          SELECT t.id, t.label, t.parent_id, t.created_at, t.updated_at, tn.level + 1
-          FROM trees t
-          INNER JOIN tree_nodes tn ON t.parent_id = tn.id
-        )
-        SELECT * FROM tree_nodes ORDER BY level, created_at
-      `, [rootId]);
-
-      if (result.rows.length === 0) {
-        return null;
-      }
-
-      const nodes = result.rows.map(row => ({
-        id: row.id,
-        label: row.label,
-        parent_id: row.parent_id,
-        created_at: row.created_at,
-        updated_at: row.updated_at
-      }));
-
-      const subtrees = this.buildTreeStructure(nodes);
-      return subtrees[0] || null;
+      return await this.prismaService.findSubtree(rootId);
     } catch (error) {
       logger.error(`Error fetching subtree for node ${rootId}:`, error);
       throw new Error('Failed to fetch subtree');
+    }
+  }
+
+  /**
+   * Get all descendants of a specific node
+   */
+  async getDescendants(nodeId: number): Promise<TreeNode[]> {
+    try {
+      return await this.prismaService.getAllDescendants(nodeId);
+    } catch (error) {
+      logger.error(`Error fetching descendants for node ${nodeId}:`, error);
+      throw new Error('Failed to fetch descendants');
     }
   }
 
@@ -184,15 +106,10 @@ class TreeService {
    */
   async deleteNode(id: number): Promise<void> {
     try {
-      const result = await db.query(
-        'DELETE FROM trees WHERE id = $1 RETURNING id',
-        [id]
-      );
-
-      if (result.rows.length === 0) {
+      const deleted = await this.prismaService.deleteTreeNode(id);
+      if (!deleted) {
         throw new Error('Node not found');
       }
-
       logger.info(`Deleted tree node: ${id}`);
     } catch (error) {
       logger.error(`Error deleting node ${id}:`, error);
@@ -205,18 +122,9 @@ class TreeService {
    */
   async updateNode(id: number, label: string): Promise<TreeNode> {
     try {
-      const result = await db.query(
-        'UPDATE trees SET label = $1 WHERE id = $2 RETURNING *',
-        [label, id]
-      );
-
-      if (result.rows.length === 0) {
-        throw new Error('Node not found');
-      }
-
+      const updatedNode = await this.prismaService.updateTreeNode(id, { label });
       logger.info(`Updated tree node: ${id} with label: ${label}`);
-
-      return this.mapDatabaseNodeToTreeNode(result.rows[0]);
+      return updatedNode;
     } catch (error) {
       logger.error(`Error updating node ${id}:`, error);
       throw error;

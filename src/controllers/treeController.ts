@@ -1,7 +1,6 @@
-import { Request, Response, NextFunction } from 'express';
+import { NextFunction, Request, Response } from 'express';
 import treeService from '../services/treeService';
 import { ApiResponse, CreateNodeRequest } from '../types';
-import logger from '../utils/logger';
 
 class TreeController {
   /**
@@ -10,10 +9,10 @@ class TreeController {
   async getAllTrees(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
       const trees = await treeService.getAllTrees();
-      
+
       const response: ApiResponse<typeof trees> = {
         success: true,
-        data: trees
+        data: trees,
       };
 
       res.json(response);
@@ -32,17 +31,20 @@ class TreeController {
       if (!label || typeof label !== 'string') {
         res.status(400).json({
           success: false,
-          error: 'Label is required and must be a string'
+          error: 'Label is required and must be a string',
         });
         return;
       }
 
-      const newNode = await treeService.createNode({ label, parentId });
-      
+      const newNode = await treeService.createNode({
+        label,
+        parentId: parentId ?? null,
+      });
+
       const response: ApiResponse<typeof newNode> = {
         success: true,
         data: newNode,
-        message: 'Node created successfully'
+        message: 'Node created successfully',
       };
 
       res.status(201).json(response);
@@ -56,29 +58,29 @@ class TreeController {
    */
   async getNodeById(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
-      const id = parseInt(req.params.id, 10);
-      
+      const id = parseInt(req.params['id'] || '', 10);
+
       if (isNaN(id)) {
         res.status(400).json({
           success: false,
-          error: 'Invalid node ID'
+          error: 'Invalid node ID',
         });
         return;
       }
 
       const node = await treeService.getNodeById(id);
-      
+
       if (!node) {
         res.status(404).json({
           success: false,
-          error: 'Node not found'
+          error: 'Node not found',
         });
         return;
       }
 
       const response: ApiResponse<typeof node> = {
         success: true,
-        data: node
+        data: node,
       };
 
       res.json(response);
@@ -92,29 +94,57 @@ class TreeController {
    */
   async getSubtree(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
-      const id = parseInt(req.params.id, 10);
-      
+      const id = parseInt(req.params['id'] || '', 10);
+
       if (isNaN(id)) {
         res.status(400).json({
           success: false,
-          error: 'Invalid node ID'
+          error: 'Invalid node ID',
         });
         return;
       }
 
       const subtree = await treeService.getSubtree(id);
-      
+
       if (!subtree) {
         res.status(404).json({
           success: false,
-          error: 'Node not found'
+          error: 'Node not found',
         });
         return;
       }
 
       const response: ApiResponse<typeof subtree> = {
         success: true,
-        data: subtree
+        data: subtree,
+      };
+
+      res.json(response);
+    } catch (error) {
+      next(error);
+    }
+  }
+
+  /**
+   * GET /api/tree/:id/descendants - Get all descendants of a specific node
+   */
+  async getDescendants(req: Request, res: Response, next: NextFunction): Promise<void> {
+    try {
+      const id = parseInt(req.params['id'] || '', 10);
+
+      if (isNaN(id)) {
+        res.status(400).json({
+          success: false,
+          error: 'Invalid node ID',
+        });
+        return;
+      }
+
+      const descendants = await treeService.getDescendants(id);
+
+      const response: ApiResponse<typeof descendants> = {
+        success: true,
+        data: descendants,
       };
 
       res.json(response);
@@ -128,13 +158,13 @@ class TreeController {
    */
   async updateNode(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
-      const id = parseInt(req.params.id, 10);
+      const id = parseInt(req.params['id'] || '', 10);
       const { label } = req.body;
-      
+
       if (isNaN(id)) {
         res.status(400).json({
           success: false,
-          error: 'Invalid node ID'
+          error: 'Invalid node ID',
         });
         return;
       }
@@ -142,17 +172,17 @@ class TreeController {
       if (!label || typeof label !== 'string') {
         res.status(400).json({
           success: false,
-          error: 'Label is required and must be a string'
+          error: 'Label is required and must be a string',
         });
         return;
       }
 
       const updatedNode = await treeService.updateNode(id, label);
-      
+
       const response: ApiResponse<typeof updatedNode> = {
         success: true,
         data: updatedNode,
-        message: 'Node updated successfully'
+        message: 'Node updated successfully',
       };
 
       res.json(response);
@@ -166,21 +196,20 @@ class TreeController {
    */
   async deleteNode(req: Request, res: Response, next: NextFunction): Promise<void> {
     try {
-      const id = parseInt(req.params.id, 10);
-      
+      const id = parseInt(req.params['id'] || '', 10);
+
       if (isNaN(id)) {
         res.status(400).json({
           success: false,
-          error: 'Invalid node ID'
+          error: 'Invalid node ID',
         });
         return;
       }
 
       await treeService.deleteNode(id);
-      
       const response: ApiResponse<null> = {
         success: true,
-        message: 'Node deleted successfully'
+        message: 'Node deleted successfully',
       };
 
       res.json(response);
@@ -196,17 +225,17 @@ class TreeController {
     try {
       // Simple database connectivity test
       await treeService.getAllTrees();
-      
+
       res.json({
         success: true,
         message: 'Tree API is healthy',
-        timestamp: new Date().toISOString()
+        timestamp: new Date().toISOString(),
       });
     } catch (error) {
       res.status(503).json({
         success: false,
         error: 'Service unavailable',
-        timestamp: new Date().toISOString()
+        timestamp: new Date().toISOString(),
       });
     }
   }

@@ -1,5 +1,6 @@
 import dotenv from 'dotenv';
 import express from 'express';
+import path from 'path';
 import db from './database/connection';
 import { compression, cors, errorHandler, helmet, rateLimiter, requestLogger } from './middleware';
 import treeRoutes from './routes/treeRoutes';
@@ -34,13 +35,23 @@ app.get('/health', (req, res) => {
 // API routes
 app.use('/api/tree', treeRoutes);
 
-// 404 handler
-app.use('*', (req, res) => {
-  res.status(404).json({
-    success: false,
-    error: 'Endpoint not found',
-    path: req.originalUrl,
-  });
+// Serve static files from the React build directory
+app.use(express.static(path.join(__dirname, '../public')));
+
+// For any other request, send back the React app's index.html file
+app.get('*', (req, res) => {
+  // Skip API routes
+  if (req.path.startsWith('/api/')) {
+    return res.status(404).json({
+      success: false,
+      error: 'Endpoint not found',
+      path: req.originalUrl,
+    });
+  }
+
+  // Serve React app for non-API routes
+  res.sendFile(path.join(__dirname, '../public/index.html'));
+  return;
 });
 
 // Error handling middleware (must be last)

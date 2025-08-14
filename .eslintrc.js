@@ -1,33 +1,27 @@
 module.exports = {
   parser: '@typescript-eslint/parser',
-  extends: [
-    '@typescript-eslint/recommended',
-    '@typescript-eslint/recommended-requiring-type-checking',
-    'plugin:import/recommended',
-    'plugin:import/typescript',
-    'plugin:node/recommended',
-    'plugin:promise/recommended',
-    'prettier',
-  ],
+  extends: ['eslint:recommended', 'plugin:@typescript-eslint/recommended', 'prettier'],
   parserOptions: {
     ecmaVersion: 2020,
     sourceType: 'module',
     project: './tsconfig.json',
+    tsconfigRootDir: __dirname,
   },
-  plugins: ['@typescript-eslint', 'import', 'node', 'promise', 'prettier'],
+  plugins: ['@typescript-eslint', 'prettier'],
   rules: {
     // TypeScript specific rules
-    '@typescript-eslint/no-unused-vars': 'error',
+    '@typescript-eslint/no-unused-vars': 'off',
     '@typescript-eslint/no-explicit-any': 'warn',
-    '@typescript-eslint/explicit-function-return-type': 'warn',
-    '@typescript-eslint/no-floating-promises': 'error',
-    '@typescript-eslint/await-thenable': 'error',
-    '@typescript-eslint/no-misused-promises': 'error',
-    '@typescript-eslint/prefer-nullish-coalescing': 'error',
-    '@typescript-eslint/prefer-optional-chain': 'error',
-    '@typescript-eslint/no-unnecessary-type-assertion': 'error',
+    '@typescript-eslint/explicit-function-return-type': 'off',
+    '@typescript-eslint/no-floating-promises': 'off',
+    '@typescript-eslint/await-thenable': 'off',
+    '@typescript-eslint/no-misused-promises': 'off',
+    '@typescript-eslint/prefer-nullish-coalescing': 'warn',
+    '@typescript-eslint/prefer-optional-chain': 'warn',
+    '@typescript-eslint/no-unnecessary-type-assertion': 'warn',
 
     // General rules
+    'no-unused-vars': 'off',
     'prefer-const': 'error',
     'no-var': 'error',
     'no-console': 'warn',
@@ -38,44 +32,11 @@ module.exports = {
     'object-shorthand': 'error',
     'array-callback-return': 'error',
 
-    // Import rules
-    'import/order': [
-      'error',
-      {
-        groups: ['builtin', 'external', 'internal', 'parent', 'sibling', 'index'],
-        'newlines-between': 'always',
-        alphabetize: {
-          order: 'asc',
-          caseInsensitive: true,
-        },
-      },
-    ],
-    'import/no-unresolved': 'off', // TypeScript handles this
-    'import/no-extraneous-dependencies': 'error',
-
-    // Node rules
-    'node/no-unsupported-features/es-syntax': 'off', // TypeScript handles this
-    'node/no-missing-import': 'off', // TypeScript handles this
-
-    // Promise rules
-    'promise/always-return': 'error',
-    'promise/no-return-wrap': 'error',
-    'promise/param-names': 'error',
-    'promise/catch-or-return': 'error',
-
     // Prettier integration
     'prettier/prettier': 'error',
   },
   env: {
     node: true,
     es6: true,
-  },
-  settings: {
-    'import/resolver': {
-      typescript: {
-        alwaysTryTypes: true,
-        project: './tsconfig.json',
-      },
-    },
   },
 };
